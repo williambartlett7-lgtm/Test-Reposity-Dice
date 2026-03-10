@@ -1,0 +1,17 @@
+# DICE Setup Pack
+
+This pack gives you the starting files and operating rules for DICE.
+
+Included:
+- docs/brand-foundation.md
+- docs/the-six.md
+- docs/daily-roll.md
+- docs/product-system.md
+- docs/tech-architecture.md
+- docs/agent-prompts.md
+- docs/setup-checklist.md
+- .github/workflows/ci.yml
+- .gitignore
+- .env.example
+
+Use these files as your first commit in the `dice-store` repo.
